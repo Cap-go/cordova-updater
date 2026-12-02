@@ -86,8 +86,8 @@ public class CordovaUpdaterPlugin: CDVPlugin, CDVPluginSchemeHandler {
         return Logger(withTag: "✨  CapgoUpdater", options: options)
     }()
 
-                public var implementation = CapgoUpdater()
-    private let pluginVersion: String = "8.2.14"
+    public var implementation = CapgoUpdater()
+    private let pluginVersion: String = "8.2.15"
     private let launchStartedAtMs = Int64(Date().timeIntervalSince1970 * 1000)
     private let launchReportLock = NSLock()
     private var launchStartReported = false
