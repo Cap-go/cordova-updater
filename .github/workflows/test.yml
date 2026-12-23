@@ -42,6 +42,8 @@ jobs:
           distribution: 'zulu'
           java-version: '21'
           cache: gradle
+      - name: Check Java 21
+        uses: Cap-go/.github/actions/check-java-21@main
       - name: Build and test Android plugin
         run: bun run verify:android
       - name: Verify packed package in example app (Android)
